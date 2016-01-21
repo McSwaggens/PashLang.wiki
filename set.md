@@ -36,5 +36,5 @@ Allocated Bytes | Minimum Input | Maximum Input
 
 ####Usage/Example
 ```
-set 0 INT32 1,234,567,890
+set 0 INT32 1234567890
 ```
