@@ -12,7 +12,7 @@ The Code is represented in these commands below;
 
 callib
 
-[ret](https://github.com/McSwaggens/PashLang/wiki/ret)
+[ret](https://github.com/McSwaggens/PashLang/wiki/re)
 
 call
 
