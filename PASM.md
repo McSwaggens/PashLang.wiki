@@ -6,18 +6,18 @@ The language is deeply tied with the engines allocated memory (RAM) so writing c
 PASM is able to call back to the host process (Host of the engine) to either get input or output some given information, but will require the host to reference a library for that to happen.
 The Code is represented in these commands below;
 
-#st
+[set](https://github.com/McSwaggens/PashLang/wiki/set)
 
-#mv
+[mov](https://github.com/McSwaggens/PashLang/wiki/mov)
 
-#cl
+callib
 
-#re
+[ret](https://github.com/McSwaggens/PashLang/wiki/ret)
 
-#ca
+call
 
-#if
+if
 
-#im
+im
 
-#me
+pt
