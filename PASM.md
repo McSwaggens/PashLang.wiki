@@ -10,9 +10,9 @@ The Code is represented in these commands below;
 
 [mov](https://github.com/McSwaggens/PashLang/wiki/mov)
 
-callib
+calib
 
-[ret](https://github.com/McSwaggens/PashLang/wiki/re)
+[re](https://github.com/McSwaggens/PashLang/wiki/re)
 
 call
 
