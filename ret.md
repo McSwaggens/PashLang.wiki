@@ -4,12 +4,12 @@ Because a method can be called to return information or return nothing (void), t
 
 Returning nothing:
 ```
-re
+ret
 ```
 
 and returning data:
 ```
-re :0
+ret :0
 ```
 in the above context `:0` is the register/address you want to return.
 
@@ -19,7 +19,7 @@ in the above context `:0` is the register/address you want to return.
 set 1 VOR 0
 pt 0
 set :0 INT32 123
-re :0
+ret :0
 ```
 
 ### Break down
@@ -43,7 +43,7 @@ Note that we're using a private `:` variable, this ensures that the variable is 
 Now we will return our variable that we just created with the `re' statement
 
 ```
-re :0
+ret :0
 ```
 
 Now that we have created our method that creates and returns our variable, let's use it!
