@@ -15,7 +15,7 @@ call 1
 pt 1
 set 0 INT32 123
 calib Standard cout_num :0
-ret
+re
 ```
 
 When we run this code we would expect it to print out the number `123` once... Right?
@@ -35,7 +35,7 @@ mov 0
 pt 1
 set :0 INT32 123
 calib Standard cout_num :0
-ret
+re
 pt 0
 ```
 
