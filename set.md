@@ -38,3 +38,13 @@ Allocated Bytes | Minimum Input | Maximum Input
 ```
 set 0 INT32 1234567890
 ```
+
+## INT64
+Allocated Bytes | Minimum Input | Maximum Input
+------------- | ------------- | -------------
+8 | 0 | 9223372036854775807
+
+####Usage/Example
+```
+set 0 INT64 9223372036854775807
+```
