@@ -1,5 +1,3 @@
-#set
-
 The set command has only one use, and that is to write data to memory (RAM).
 The commands fist parameter is the register you wish to write data to.
 Parameter 2 is the write operation you wish to use, this may be a math calculation, an integer, a returned value etc...
