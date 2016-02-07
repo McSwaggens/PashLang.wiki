@@ -23,7 +23,7 @@ When we run this code we would expect it to print out the number `123` once... R
 Well what we get is that it prints the number `123` out twice (not what we want)
 
 #####Breaking down the problem
-When we jump into the method we're using the call command and creating a new instance, when we hit the ret statement we return back to the call statement and keep going, hence executing the code a second time.
+When we jump into the method we're using the call command and creating a new instance, when we hit the re statement we return back to the call statement and keep going, hence executing the code a second time.
 
 An easy way to stop this is creating another point (pt) and using it as an escape for the mov command.
 
@@ -39,4 +39,4 @@ re
 pt 0
 ```
 
-The mov command isn't just for escapes it's used in loops and if statements.
+The mov command isn't just for escapes it's used in loops and if statements/logic.
