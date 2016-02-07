@@ -48,3 +48,53 @@ Allocated Bytes | Minimum Input | Maximum Input
 ```
 set 0 INT64 9223372036854775807
 ```
+
+## QMATH - Quick Math
+
+Notes:
+- Performs a basic mathematical operation with 2 numbers
+- Requires a byte context (1, 2, 4, 8)
+- You can use an integer lower than the required byte context, but not higher.
+####Usage/Example
+64 bit integers
+```
+set 0 INT64 10
+set 1 INT32 2
+set 2 QMATH 8 0*2
+```
+Note in the code above we are allowed to use a 32bit integer in an 8 byte (64 bit) context.
+
+
+32 bit integers
+```
+set 0 INT32 10
+set 1 INT32 2
+set 2 QMATH 8 0*2
+```
+
+
+16 bit integers
+```
+set 0 INT64 10
+set 1 INT32 2
+set 2 QMATH 8 0*2
+```
+
+The code in the examples above all return 20
+
+## PTR
+
+The Pointer (PTR) operator changes the current pointers address to another pointers address
+
+####Usage/Example
+```
+set 0 INT32 111
+set 1 INT32 222
+set 1 PTR 0
+set 0 INT32 333
+calib Standard cout_num 1
+```
+
+The above code will print out 333
+
+## VOP - Value Of Pointer
