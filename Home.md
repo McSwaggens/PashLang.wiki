@@ -1,6 +1,15 @@
 <div style="text-align:center"><img src ="https://raw.githubusercontent.com/McSwaggens/PashLang/master/Pash%20Lang.png" /></div>
-### Getting Started
 
-### Advanced
+Here are some useful links to get you started with PashLang
+***PASM***
 
-###
+[Getting Started With PASM](https://github.com/McSwaggens/PashLang/wiki/Getting-Started-With-PASM)
+
+[Set Operator](https://github.com/McSwaggens/PashLang/wiki/set)
+
+[Mov Operator](https://github.com/McSwaggens/PashLang/wiki/mov)
+
+
+***Crocodile Script***
+
+[Getting Started With PASM](https://github.com/McSwaggens/PashLang/wiki/Getting-Started-With-PASM)
