@@ -14,6 +14,6 @@ Here are some useful links to get you started with the PashLang family
 
 ***GNU, UNIX and Linux***
 
-[Support](https://github.com/McSwaggens/PashLang/wiki/GUL_Support)
+[Support](https://github.com/McSwaggens/PashLang/wiki/OS-Support)
 
-[Overview](https://github.com/McSwaggens/PashLang/wiki/GUL_Overview)
+[Overview](https://github.com/McSwaggens/PashLang/wiki/OS-Support)
