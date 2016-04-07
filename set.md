@@ -80,9 +80,9 @@ set 2 QMATH 8 0*2
 
 The code in the examples above all return 20
 
-## PTR
+## PTR - Pointer
 
-The Pointer (PTR) operator changes the current pointers address to another pointers address
+The Pointer (PTR) operator changes the current registers address to another registers address
 
 ####Usage/Example
 ```
@@ -96,3 +96,14 @@ calib Standard cout_num 1
 The above code will print out 333
 
 ## VOP - Value Of Pointer
+
+The VOP operator copies the data from another register.
+
+####Usage/Example
+```
+set 0 INT32 1
+set 1 VOP 0
+set 0 INT32 2
+calib Standard cout_num 0
+```
+The example above will print out the value of 1.
