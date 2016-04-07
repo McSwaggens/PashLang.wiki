@@ -1,5 +1,3 @@
-<div style="text-align:center"><img src ="https://raw.githubusercontent.com/McSwaggens/PashLang/master/Pash%20Lang.png" /></div>
-
 Here are some useful links to get you started with the PashLang family
 
 ***PASM***
@@ -15,6 +13,6 @@ Operators:
 [Re Operator](https://github.com/McSwaggens/PashLang/wiki/re)
 
 
-***Crocodile Script***
+***Puffin***
 
-[Getting Started With PASM](https://github.com/McSwaggens/PashLang/wiki/Getting-Started-With-PASM)
+[Puffin Overview](https://github.com/McSwaggens/PashLang/wiki/Getting-Started-With-PASM)
