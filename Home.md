@@ -2,17 +2,18 @@ Here are some useful links to get you started with the PashLang family
 
 ***PASM***
 
+[Overview](https://github.com/McSwaggens/PashLang/wiki/PASM-Overview)
+
 [Getting Started With PASM](https://github.com/McSwaggens/PashLang/wiki/Getting-Started-With-PASM)
 
-Operators:
-
-[Set Operator](https://github.com/McSwaggens/PashLang/wiki/set)
-
-[Mov Operator](https://github.com/McSwaggens/PashLang/wiki/mov)
-
-[Re Operator](https://github.com/McSwaggens/PashLang/wiki/re)
-
+[Command Overview](https://github.com/McSwaggens/PashLang/wiki/PASM-Commands)
 
 ***Puffin***
 
-[Puffin Overview](https://github.com/McSwaggens/PashLang/wiki/Getting-Started-With-PASM)
+[Overview](https://github.com/McSwaggens/PashLang/wiki/Puffin_Overview)
+
+***GNU, UNIX and Linux***
+
+[Support](https://github.com/McSwaggens/PashLang/wiki/GUL_Support)
+
+[Overview](https://github.com/McSwaggens/PashLang/wiki/GUL_Overview)
