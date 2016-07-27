@@ -1,4 +1,4 @@
-Here are some useful links to get you started with the PashLang family
+Here are some useful links to get you started with PashLang
 
 ***PASM***
 
@@ -8,11 +8,7 @@ Here are some useful links to get you started with the PashLang family
 
 [Command Overview](https://github.com/McSwaggens/PashLang/wiki/PASM-Commands)
 
-***Puffin***
-
-[Overview](https://github.com/McSwaggens/PashLang/wiki/Puffin_Overview)
-
-***GNU, UNIX and Linux***
+***OS***
 
 [Support](https://github.com/McSwaggens/PashLang/wiki/OS-Support)
 
